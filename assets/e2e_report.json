@@ -1,0 +1,394 @@
+{
+  "video": "C:\\Users\\ACER\\Desktop\\Clipping\\assets\\demo_speech.mp4",
+  "stages": {
+    "upload": {
+      "id": "prj_e887e9730b7646e5a75875e6",
+      "title": "E2E demo — demo_speech",
+      "source_type": "upload",
+      "source_url": null,
+      "original_filename": "demo_speech.mp4",
+      "status": "UPLOADED",
+      "duration": 90.46,
+      "width": 1280,
+      "height": 720,
+      "fps": 30.0,
+      "video_codec": "h264",
+      "audio_codec": "aac",
+      "audio_channels": 1,
+      "sample_rate": 22050,
+      "has_audio": true,
+      "size_bytes": 2078604,
+      "language": null,
+      "error": null,
+      "settings_json": {
+        "target_min_sec": 20.0,
+        "target_max_sec": 60.0,
+        "max_clips": 3,
+        "language": "en",
+        "style": "auto",
+        "prompt": null,
+        "use_scene_detection": true
+      },
+      "created_at": "2026-11-11T20:25:04.892996",
+      "updated_at": "2026-11-11T20:25:05.372609",
+      "clip_count": 0,
+      "approved_count": 0,
+      "rendered_count": 0,
+      "latest_job": null,
+      "thumbnail_url": "/api/projects/prj_e887e9730b7646e5a75875e6/thumbnail"
+    },
+    "analyze": {
+      "id": "job_96d9ea200c2646fb8fe1e09c",
+      "project_id": "prj_e887e9730b7646e5a75875e6",
+      "kind": "analyze",
+      "status": "COMPLETED",
+      "stage": "COMPLETED",
+      "progress": 100.0,
+      "message": "Found 1 clip suggestion(s)",
+      "error": null,
+      "error_code": null,
+      "hint": null,
+      "logs": [
+        {
+          "ts": 1794428705.4471915,
+          "level": "INFO",
+          "message": "Starting analysis",
+          "project": "prj_e887e9730b7646e5a75875e6"
+        },
+        {
+          "ts": 1794428705.5846949,
+          "level": "INFO",
+          "message": "Media probed",
+          "duration": 90.46,
+          "resolution": "1280x720",
+          "fps": 30.0,
+          "audio": true
+        },
+        {
+          "ts": 1794428705.902357,
+          "level": "INFO",
+          "message": "Extracting audio track"
+        },
+        {
+          "ts": 1794428706.075641,
+          "level": "INFO",
+          "message": "Starting transcription",
+          "model": "small"
+        },
+        {
+          "ts": 1794428748.0713718,
+          "level": "INFO",
+          "message": "Transcription complete",
+          "language": "en",
+          "segments": 25,
+          "words": 189,
+          "device": "cpu"
+        },
+        {
+          "ts": 1794428748.088875,
+          "level": "INFO",
+          "message": "Unloading transcription model to free memory for the LLM"
+        },
+        {
+          "ts": 1794428749.758497,
+          "level": "INFO",
+          "message": "LLM provider health",
+          "provider": "ollama",
+          "ok": true,
+          "detail": "Ollama ready with qwen2.5:3b"
+        },
+        {
+          "ts": 1794428928.1859202,
+          "level": "INFO",
+          "message": "AI detection complete",
+          "candidates": 1,
+          "chunks": 1,
+          "model": "qwen2.5:3b"
+        },
+        {
+          "ts": 1794428928.192873,
+          "level": "INFO",
+          "message": "Ranked clips",
+          "kept": 1,
+          "dropped": 0
+        },
+        {
+          "ts": 1794428928.2119875,
+          "level": "INFO",
+          "message": "Saved clip suggestions",
+          "count": 1
+        }
+      ],
+      "payload_json": {},
+      "attempts": 1,
+      "cancel_requested": false,
+      "created_at": "2026-11-11T20:25:05.392001",
+      "started_at": "2026-11-11T20:25:05.439824",
+      "finished_at": "2026-11-11T20:28:48.216857"
+    },
+    "render": {
+      "id": "job_b27eff9b7e7c437c89a88aeb",
+      "project_id": "prj_e887e9730b7646e5a75875e6",
+      "kind": "render",
+      "status": "COMPLETED",
+      "stage": "COMPLETED",
+      "progress": 100.0,
+      "message": "Rendered 1/1 clip(s)",
+      "error": null,
+      "error_code": null,
+      "hint": null,
+      "logs": [
+        {
+          "ts": 1794428931.1591082,
+          "level": "INFO",
+          "message": "Starting render batch",
+          "clips": 1
+        },
+        {
+          "ts": 1794428931.1727495,
+          "level": "INFO",
+          "message": "Rendering clip 1/1",
+          "clip": "clip_cc17a34bf566479f92a195c2",
+          "title": "Consistency Beats Intensity"
+        },
+        {
+          "ts": 1794428939.174847,
+          "level": "INFO",
+          "message": "Reframe plan: single (method=mediapipe, faces=100%)"
+        },
+        {
+          "ts": 1794428944.9796293,
+          "level": "INFO",
+          "message": "Rendering clip.mp4 (34.2s, single)"
+        },
+        {
+          "ts": 1794428953.0192814,
+          "level": "INFO",
+          "message": "Rendered clip.mp4 in 21.8s (4.5 MB, 1080x1920)"
+        },
+        {
+          "ts": 1794428953.0261276,
+          "level": "INFO",
+          "message": "Clip rendered and verified",
+          "clip": "clip_cc17a34bf566479f92a195c2",
+          "size": 4669984,
+          "ms": 21839
+        },
+        {
+          "ts": 1794428953.0364473,
+          "level": "INFO",
+          "message": "Render batch complete",
+          "rendered": 1,
+          "failed": 0
+        }
+      ],
+      "payload_json": {
+        "clip_ids": [
+          "clip_cc17a34bf566479f92a195c2"
+        ],
+        "render_settings": {
+          "caption_preset": "modern_podcast",
+          "caption_font": "Arial",
+          "caption_size": 62,
+          "caption_position": "bottom",
+          "caption_margin_v": 280,
+          "highlight_color": "#8B5CF6",
+          "text_color": "#FFFFFF",
+          "outline_color": "#000000",
+          "outline_width": 4.0,
+          "uppercase": false,
+          "word_pop": true,
+          "reframe_mode": "auto",
+          "manual_focus_x": null,
+          "zoom": false,
+          "zoom_amount": 0.04,
+          "normalize_audio": true,
+          "music_volume": 0.12,
+          "music_track": null
+        },
+        "music_track": null
+      },
+      "attempts": 1,
+      "cancel_requested": false,
+      "created_at": "2026-11-11T20:28:51.116770",
+      "started_at": "2026-11-11T20:28:51.140769",
+      "finished_at": "2026-11-11T20:29:13.034203"
+    }
+  },
+  "capabilities": {
+    "ffmpeg": {
+      "available": true,
+      "detail": "ffmpeg version 8.0.1-essentials_build-www.gyan.dev Copyright (c) 2000-2025 the FFmpeg developers"
+    },
+    "ffprobe": {
+      "available": true,
+      "detail": "ffprobe version 8.0.1-essentials_build-www.gyan.dev Copyright (c) 2007-2025 the FFmpeg developers"
+    },
+    "whisper": {
+      "installed": true,
+      "model": "small",
+      "device": "cuda",
+      "compute_type": "float16",
+      "cuda_devices": 1,
+      "detail": "faster-whisper ready (device=cuda, compute=float16); automatic CPU fallback if CUDA libraries are missing"
+    },
+    "llm": {
+      "provider": "ollama",
+      "model": "qwen2.5:3b",
+      "healthy": true,
+      "message": "Ollama ready with qwen2.5:3b · fallback qwen3:0.6b"
+    },
+    "storage": {
+      "root": "C:\\Users\\ACER\\Desktop\\Clipping\\backend\\storage",
+      "free_bytes": 15044292608,
+      "total_bytes": 242493681664
+    },
+    "caption_presets": [
+      {
+        "id": "modern_podcast",
+        "name": "Modern podcast",
+        "description": "White text with a violet word-by-word highlight"
+      },
+      {
+        "id": "minimal",
+        "name": "Minimal",
+        "description": "Small, clean captions with no pop animation"
+      },
+      {
+        "id": "bold_viral",
+        "name": "Bold viral",
+        "description": "Large uppercase captions with a yellow highlight"
+      },
+      {
+        "id": "cinematic",
+        "name": "Cinematic",
+        "description": "Serif captions with warm tones and wide spacing"
+      }
+    ],
+    "fonts": [
+      "Arial",
+      "Arial Black",
+      "Arial Narrow",
+      "Impact",
+      "Verdana",
+      "Tahoma",
+      "Trebuchet MS",
+      "Georgia",
+      "Times New Roman",
+      "Segoe UI",
+      "Consolas",
+      "Courier New",
+      "Comic Sans MS"
+    ],
+    "limits": {
+      "max_upload_mb": 4096,
+      "max_video_duration_sec": 14400,
+      "min_video_duration_sec": 5,
+      "allowed_extensions": [
+        ".avi",
+        ".m4v",
+        ".mkv",
+        ".mov",
+        ".mp4",
+        ".mpeg",
+        ".mpg",
+        ".ts",
+        ".webm"
+      ],
+      "target_clip_min_sec": 20.0,
+      "target_clip_max_sec": 60.0,
+      "max_candidates": 12,
+      "render_fps": 30,
+      "render_crf": 20
+    },
+    "setup_hints": [
+      "CUDA is visible. If transcription reports a missing cublas64_12.dll, ClipForge retries on CPU automatically. Install the NVIDIA CUDA 12 runtime or set WHISPER_DEVICE=cpu to skip the attempt.",
+      "If `qwen2.5:3b` times out or runs out of memory, detection retries once with `qwen3:0.6b`. Pull it with `ollama pull qwen3:0.6b`."
+    ]
+  },
+  "project_id": "prj_e887e9730b7646e5a75875e6",
+  "transcript": {
+    "language": "en",
+    "words": 189,
+    "segments": 25,
+    "preview": "Here is something most people get wrong about learning any new skill. They believe talent is the starting line."
+  },
+  "clips": [
+    {
+      "id": "clip_cc17a34bf566479f92a195c2",
+      "project_id": "prj_e887e9730b7646e5a75875e6",
+      "start": 12.22,
+      "end": 46.47,
+      "duration": 34.25,
+      "title": "Consistency Beats Intensity",
+      "hook": "The lesson is simple.",
+      "description": "Highlights the importance of consistency over intense effort in skill development.",
+      "category": "motivation",
+      "reason": "Presents a clear, concise lesson on the power of consistent improvement over intense bursts of work.",
+      "transcript": "When I started editing videos, I was terrible. My first 10 videos took 12 hours each, and almost nobody watched them. I almost quit. But I changed one thing. I stopped trying to make every video perfect, and started shipping one small improvement every week. Within three months, my editing time dropped from 12 hours to 4. Within six months, one of those videos reached 200,000 views. The lesson is simple.",
+      "opening_line": "Here is something most people get wrong about learning any new skill.",
+      "closing_line": "The lesson is simple. Consistency beats intensity, because consistency compounds.",
+      "scores_json": {
+        "hook": 100.0,
+        "emotion": 95.0,
+        "standalone": 100.0,
+        "value": 100.0,
+        "story": 80.0,
+        "pacing": 83.7,
+        "composite": 95.4
+      },
+      "composite_score": 95.4,
+      "warnings_json": [
+        "Start snapped to the nearest sentence boundary.",
+        "End snapped to the nearest sentence boundary."
+      ],
+      "status": "SUGGESTED",
+      "render_settings_json": {},
+      "file_size": null,
+      "out_width": null,
+      "out_height": null,
+      "render_ms": null,
+      "render_error": null,
+      "rendered_at": null,
+      "created_at": "2026-11-11T20:28:48.210104",
+      "updated_at": "2026-11-11T20:28:48.210110",
+      "video_url": null,
+      "thumbnail_url": null,
+      "preview_url": "/api/clips/clip_cc17a34bf566479f92a195c2/preview"
+    }
+  ],
+  "exports": {
+    "items": [
+      {
+        "clip_id": "clip_cc17a34bf566479f92a195c2",
+        "project_id": "prj_e887e9730b7646e5a75875e6",
+        "project_title": "E2E demo — demo_speech",
+        "title": "Consistency Beats Intensity",
+        "filename": "Consistency_Beats_Intensity_a195c2.mp4",
+        "duration": 34.25,
+        "width": 1080,
+        "height": 1920,
+        "file_size": 4669984,
+        "rendered_at": "2026-11-11T20:29:13.024028",
+        "video_url": "/api/clips/clip_cc17a34bf566479f92a195c2/video",
+        "thumbnail_url": "/api/clips/clip_cc17a34bf566479f92a195c2/thumbnail",
+        "download_url": "/api/exports/clip_cc17a34bf566479f92a195c2/download"
+      }
+    ],
+    "total": 1,
+    "total_bytes": 4669984
+  },
+  "download": {
+    "path": "C:\\Users\\ACER\\Desktop\\Clipping\\assets\\e2e_output.mp4",
+    "bytes": 4669984,
+    "width": 1080,
+    "height": 1920,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "duration": 34.266667
+  },
+  "preview_bytes": 2782379,
+  "thumbnail_bytes": 57582,
+  "bundle_bytes": 4673300,
+  "ok": true
+}

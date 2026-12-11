@@ -1,0 +1,36 @@
+# ClipForge AI backend dependencies (verified on Windows 11, Python 3.13)
+fastapi==0.129.0
+uvicorn[standard]==0.41.0
+sqlalchemy==2.0.54
+pydantic==2.12.5
+pydantic-settings==2.16.2
+python-multipart==0.0.33
+python-dotenv==1.2.4
+aiofiles==25.1.0
+httpx==0.28.1
+# Encrypts OAuth tokens at rest and signs expiring media URLs.
+cryptography==46.0.5
+
+# Transcription / AI
+faster-whisper==1.2.1
+ctranslate2==4.9.0
+# PyAV 19 removed the `metadata_errors` argument that faster-whisper 1.2.1 still
+# passes to av.open(). Pin below 19 until faster-whisper ships a compatible release.
+av==18.1.0
+huggingface-hub==2.4.0
+
+# Video analysis
+mediapipe==1.2.2
+scenedetect==0.7.3
+opencv-python==4.13.0.92
+numpy>=1.26,<3
+pillow>=10.4
+
+# Media ingest
+yt-dlp>=2026.1.15
+
+# Reaps FFmpeg capture processes left behind by a crashed backend.
+psutil==7.2.2
+
+# Tests
+pytest==9.1.1
