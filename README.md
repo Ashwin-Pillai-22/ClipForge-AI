@@ -1,4 +1,4 @@
-# ClipForge AI
+<div align="center">ClipForge AI</div>
 
 A fully local, end-to-end AI video clipping studio. Upload a long video (or import a URL you own the rights to), get a real word-level transcript, let a local LLM propose ranked short-form moments with transparent scores, then render polished 9:16, 16:9 or 1:1 clips with face-aware reframing and animated, mood-aware word-highlight captions.
 
